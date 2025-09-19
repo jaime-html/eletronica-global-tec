@@ -1,0 +1,65 @@
+/* Reset simples */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; line-height: 1.5; color: #222; background: #f6f7fb; }
+
+/* container central */
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+/* Header */
+.site-header { background: #fff; border-bottom: 2px solid #0b66d6; }
+.header-inner { display: flex; align-items: center; gap: 18px; padding: 14px 0; flex-wrap: wrap; }
+.logo img { width: 100px; height: auto; }
+.business-info h1 { font-size: 26px; color: #0b66d6; margin-bottom: 4px; }
+.tagline { color: #555; margin-bottom: 6px; font-weight: 500; }
+.contacts a { color: #0b66d6; text-decoration: none; font-weight: bold; }
+
+/* nav */
+.main-nav { background: #0b66d6; }
+.main-nav .container { padding: 8px 20px; }
+.main-nav ul { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; }
+.main-nav a { color: #fff; text-decoration: none; font-weight: 600; }
+
+/* hero */
+.hero { background: #e6f0ff; padding: 50px 0; display: flex; justify-content: center; align-items: center; }
+.hero-inner { display: flex; flex-wrap: wrap; gap: 30px; align-items: center; justify-content: space-between; }
+.hero-content h2 { font-size: 32px; margin-bottom: 16px; color: #0b66d6; }
+.hero-content p { margin-bottom: 16px; font-size: 18px; }
+.hero .cta { padding: 12px 24px; background: #0b66d6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 700; }
+.hero-image img { max-width: 400px; width: 100%; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+/* seções */
+.section { padding: 36px 0; }
+.section h2 { margin-bottom: 24px; font-size: 24px; text-align: center; color: #0b66d6; }
+
+/* grid de serviços */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 6px 14px rgba(16,24,40,0.06); text-align: center; transition: transform 0.3s; }
+.card:hover { transform: translateY(-6px); }
+
+/* contato */
+.contact p { margin-bottom: 10px; }
+.contact a { color: #0b66d6; text-decoration: none; font-weight: bold; }
+
+/* footer */
+.site-footer { background: #0b66d6; color: #fff; padding: 20px 0; text-align: center; font-size: 14px; }
+
+/* responsivo */
+@media (max-width: 900px) {
+  .hero-inner { flex-direction: column; text-align: center; }
+  .hero-image img { max-width: 300px; }
+  .header-inner { justify-content: center; text-align: center; }
+  .main-nav ul { flex-direction: column; align-items: center; gap: 10px; }
+}
+/* Logo no header */
+.logo-header img {
+  width: 150px;  /* ajuste conforme desejar */
+  height: auto;
+}
+
+/* Logo no hero */
+.logo-hero {
+  width: 100px;  /* menor que o do header */
+  height: auto;
+}
+
+
